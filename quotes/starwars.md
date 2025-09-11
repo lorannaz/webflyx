@@ -1,3 +1,5 @@
+C: add quotes
+
 - "May the Force be with you"
 - "I find your lack of faith disturbing"
 - "I am your father"
